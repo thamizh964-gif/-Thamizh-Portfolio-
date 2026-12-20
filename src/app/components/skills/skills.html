@@ -1,1 +1,36 @@
-<p>skills works!</p>
+<section class="skills-section">
+
+  <div class="skills-container">
+
+    <p class="section-subtitle">MY TECHNICAL EXPERTISE</p>
+
+    <h1>My <span>Skills</span></h1>
+
+    <p class="skills-description">
+      These are the technical skills and tools I have learned
+      and practiced during my Full Stack Development training.
+    </p>
+
+    <div class="skills-grid">
+
+      @for (category of skillCategories; track category.title) {
+        <div class="skill-card">
+
+          <h2>{{ category.title }}</h2>
+
+          <div class="skill-list">
+            @for (skill of category.skills; track skill) {
+              <span class="skill-item">
+                {{ skill }}
+              </span>
+            }
+          </div>
+
+        </div>
+      }
+
+    </div>
+
+  </div>
+
+</section>

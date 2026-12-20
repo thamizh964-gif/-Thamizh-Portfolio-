@@ -1,1 +1,58 @@
-<p>projects works!</p>
+<section class="projects-section">
+
+  <div class="projects-container">
+
+    <p class="section-subtitle">MY WORK</p>
+
+    <h1>My <span>Projects</span></h1>
+
+    <p class="projects-description">
+      Here is a project I developed during my practical
+      Full Stack Development training.
+    </p>
+
+    <div class="projects-grid">
+
+      @for (project of projects; track project.title) {
+
+        <div class="project-card">
+
+          <div class="project-header">
+            <span class="project-category">
+              {{ project.category }}
+            </span>
+
+            <h2>{{ project.title }}</h2>
+          </div>
+
+          <p class="project-description">
+            {{ project.description }}
+          </p>
+
+          <h3>Technologies Used</h3>
+
+          <div class="technology-list">
+            @for (technology of project.technologies; track technology) {
+              <span class="technology-item">
+                {{ technology }}
+              </span>
+            }
+          </div>
+
+          <h3>Key Responsibilities</h3>
+
+          <ul>
+            @for (feature of project.features; track feature) {
+              <li>{{ feature }}</li>
+            }
+          </ul>
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>

@@ -1,1 +1,45 @@
-<p>education works!</p>
+<section class="education-section">
+
+  <div class="education-container">
+
+    <p class="section-subtitle">MY ACADEMIC JOURNEY</p>
+
+    <h1>My <span>Education</span></h1>
+
+    <p class="education-description">
+      My educational qualifications and academic background.
+    </p>
+
+    <div class="education-grid">
+
+      @for (education of educationDetails; track education.qualification) {
+
+        <div class="education-card">
+
+          <div class="education-year">
+            {{ education.year }}
+          </div>
+
+          <h2>{{ education.qualification }}</h2>
+
+          <h3>{{ education.fullName }}</h3>
+
+          <p class="institution">
+            {{ education.institution }}
+          </p>
+
+          @if (education.result) {
+            <p class="result">
+              {{ education.result }}
+            </p>
+          }
+
+        </div>
+
+      }
+
+    </div>
+
+  </div>
+
+</section>
