@@ -1,36 +1,98 @@
-<section class="skills-section">
 
+<section class="skills-section">
   <div class="skills-container">
 
-    <p class="section-subtitle">MY TECHNICAL EXPERTISE</p>
-
-    <h1>My <span>Skills</span></h1>
-
-    <p class="skills-description">
-      These are the technical skills and tools I have learned
-      and practiced during my Full Stack Development training.
-    </p>
+    <div class="section-heading">
+      <p>MY TECHNICAL EXPERTISE</p>
+      <h1>My <span>Skills</span></h1>
+      <div class="underline"></div>
+      <p class="subtitle">
+        Technologies and tools I use to build modern web applications.
+      </p>
+    </div>
 
     <div class="skills-grid">
 
-      @for (category of skillCategories; track category.title) {
-        <div class="skill-card">
-
-          <h2>{{ category.title }}</h2>
-
-          <div class="skill-list">
-            @for (skill of category.skills; track skill) {
-              <span class="skill-item">
-                {{ skill }}
-              </span>
-            }
-          </div>
-
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>C#</h3>
+          <span>85%</span>
         </div>
-      }
+        <div class="progress">
+          <div class="progress-bar" style="width: 85%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>.NET / ASP.NET Core Web API</h3>
+          <span>85%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: 85%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>Angular</h3>
+          <span>75%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: 75%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>TypeScript</h3>
+          <span>70%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: 70%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>SQL Server</h3>
+          <span>80%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: 80%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>Entity Framework Core</h3>
+          <span>75%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: 75%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>HTML & CSS</h3>
+          <span>80%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: 80%"></div>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-info">
+          <h3>Git & GitHub</h3>
+          <span>70%</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar" style="width: 70%"></div>
+        </div>
+      </div>
 
     </div>
-
   </div>
-
 </section>

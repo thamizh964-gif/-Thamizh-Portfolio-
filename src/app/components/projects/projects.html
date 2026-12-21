@@ -1,55 +1,63 @@
+
 <section class="projects-section">
 
   <div class="projects-container">
 
-    <p class="section-subtitle">MY WORK</p>
-
-    <h1>My <span>Projects</span></h1>
-
-    <p class="projects-description">
-      Here is a project I developed during my practical
-      Full Stack Development training.
-    </p>
+    <div class="section-heading">
+      <p>MY RECENT WORK</p>
+      <h1>My <span>Projects</span></h1>
+      <div class="underline"></div>
+      <p class="subtitle">
+        Some of the projects I have developed using modern technologies.
+      </p>
+    </div>
 
     <div class="projects-grid">
 
-      @for (project of projects; track project.title) {
+      <div class="project-card">
 
-        <div class="project-card">
+        <div class="project-icon">🧾</div>
 
-          <div class="project-header">
-            <span class="project-category">
-              {{ project.category }}
-            </span>
+        <span class="project-category">Full Stack Development</span>
 
-            <h2>{{ project.title }}</h2>
-          </div>
+        <h2>Invoice Management System</h2>
 
-          <p class="project-description">
-            {{ project.description }}
-          </p>
+        <p class="project-description">
+          A full-stack web application designed to manage
+          invoices and business operations efficiently.
+          Developed using Angular, .NET Web API and SQL Server.
+        </p>
 
-          <h3>Technologies Used</h3>
-
-          <div class="technology-list">
-            @for (technology of project.technologies; track technology) {
-              <span class="technology-item">
-                {{ technology }}
-              </span>
-            }
-          </div>
-
-          <h3>Key Responsibilities</h3>
-
-          <ul>
-            @for (feature of project.features; track feature) {
-              <li>{{ feature }}</li>
-            }
-          </ul>
-
+        <div class="tech-stack">
+          <span>C#</span>
+          <span>.NET Web API</span>
+          <span>Angular</span>
+          <span>SQL Server</span>
+          <span>EF Core</span>
+          <span>JWT</span>
         </div>
 
-      }
+        <div class="project-features">
+          <h3>Key Features</h3>
+          <ul>
+            <li>REST API development</li>
+            <li>CRUD operations</li>
+            <li>JWT Authentication</li>
+            <li>Database integration</li>
+            <li>Swagger API testing</li>
+          </ul>
+        </div>
+
+        <div class="project-buttons">
+          <a href="https://github.com/thamizhs964-gif/invoice_core10API"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="project-btn">
+            GitHub ↗
+          </a>
+        </div>
+
+      </div>
 
     </div>
 

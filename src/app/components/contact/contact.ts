@@ -7,4 +7,8 @@ import { Component } from '@angular/core';
   templateUrl: './contact.html',
   styleUrl: './contact.css'
 })
-export class Contact {}
+export class Contact {
+  email = 'thamizhs964@gmail.com';
+  phone = '9003695279';
+  location = 'Villupuram, Tamil Nadu';
+}
