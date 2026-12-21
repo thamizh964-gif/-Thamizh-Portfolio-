@@ -1,1 +1,52 @@
-<p>home works!</p>
+<section class="hero">
+  <div class="hero-content">
+
+    <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+    <h1>
+      Hi, I'm <span>{{ name }}</span>
+    </h1>
+
+    <h2>
+      Aspiring <span>{{ role }}</span>
+    </h2>
+
+    <p class="description">
+      {{ description }}
+    </p>
+
+    <div class="hero-buttons">
+      <a routerLink="/projects" class="btn primary-btn">
+        View My Projects
+      </a>
+
+      <a href="/resume.pdf"
+         download
+         class="btn secondary-btn">
+        Download Resume
+      </a>
+    </div>
+
+    <div class="social-links">
+      <a href="https://github.com/thamizh964-gif"
+         target="_blank"
+         rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+
+      <a href="https://www.linkedin.com/in/thamiz24/"
+         target="_blank"
+         rel="noopener noreferrer">
+        LinkedIn ↗
+      </a>
+    </div>
+
+  </div>
+
+  <div class="hero-image">
+    <div class="profile-circle">
+      <span>TS</span>
+    </div>
+    <p>.NET Full Stack Developer</p>
+  </div>
+</section>
