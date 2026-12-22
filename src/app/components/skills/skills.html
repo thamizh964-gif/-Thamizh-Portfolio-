@@ -11,48 +11,6 @@
       </p>
     </div>
 
-    <!-- Admin Only: Add Skill Button -->
-    <div class="add-skill-area" *ngIf="isAdmin">
-      <button class="add-btn" (click)="openForm()">
-        + Add New Skill
-      </button>
-    </div>
-
-    <!-- Admin Only: Add / Edit Form -->
-    <div class="skill-form" *ngIf="isAdmin && showForm">
-      <h2>{{ editingIndex !== null ? 'Edit Skill' : 'Add New Skill' }}</h2>
-
-      <input
-        type="text"
-        placeholder="Skill name"
-        [(ngModel)]="formSkill.name">
-
-      <select [(ngModel)]="formSkill.category">
-        <option value="">Select Category</option>
-        <option *ngFor="let category of skillCategories"
-                [value]="category.title">
-          {{ category.title }}
-        </option>
-      </select>
-
-      <input
-        type="number"
-        min="0"
-        max="100"
-        placeholder="Skill percentage (optional)"
-        [(ngModel)]="formSkill.level">
-
-      <input
-        type="text"
-        placeholder="Devicon CSS class (optional)"
-        [(ngModel)]="formSkill.icon">
-
-      <div class="form-actions">
-        <button class="save-btn" (click)="saveSkill()">Save Skill</button>
-        <button class="cancel-btn" (click)="closeForm()">Cancel</button>
-      </div>
-    </div>
-
     <!-- Skill Categories -->
     <div class="category-list">
 
@@ -64,7 +22,7 @@
         <div class="skills-grid">
 
           <div class="skill-card"
-               *ngFor="let skill of category.skills; let i = index">
+               *ngFor="let skill of category.skills">
 
             <div class="skill-top">
 
@@ -79,30 +37,8 @@
 
               <div class="skill-info">
                 <h3>{{ skill.name }}</h3>
-
-                <span *ngIf="skill.level !== null">
-                  {{ skill.level }}%
-                </span>
               </div>
 
-            </div>
-
-            <div class="progress"
-                 *ngIf="skill.level !== null">
-              <div class="progress-bar"
-                   [style.width.%]="skill.level">
-              </div>
-            </div>
-
-            <!-- Admin Only: Edit / Delete -->
-            <div class="skill-actions" *ngIf="isAdmin">
-              <button (click)="editSkill(category, i)">
-                Edit
-              </button>
-
-              <button (click)="deleteSkill(category, i)">
-                Delete
-              </button>
             </div>
 
           </div>

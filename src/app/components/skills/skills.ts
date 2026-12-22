@@ -56,7 +56,7 @@ export class Skills {
         { name: 'ASP.NET Core Web API', icon: 'devicon-dotnetcore-plain colored', level: 85 },
         { name: 'RESTful APIs', icon: 'devicon-dotnetcore-plain colored', level: null },
         { name: 'Entity Framework Core', icon: 'devicon-dotnetcore-plain colored', level: 75 },
-        { name: 'ADO.NET', icon: 'devicon-dotnet-plain colored', level: null },
+        { name: 'ASP.NET Core ', icon: 'devicon-dotnetcore-plain colored', level: null },
         { name: 'LINQ', icon: 'devicon-dotnetcore-plain colored', level: null },
         { name: 'Stored Procedures', icon: 'devicon-azuresqldatabase-plain colored', level: null },
         { name: 'Dependency Injection', icon: 'devicon-dotnetcore-plain colored', level: null },
