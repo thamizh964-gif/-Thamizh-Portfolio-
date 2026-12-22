@@ -23,8 +23,17 @@ body {
 }
 
 .logo {
-  font-size: 27px;
-  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.logo img {
+  display: block;
+  width: auto;
+  height: 54px;
+  max-width: 220px;
+  object-fit: contain;
 }
 
 .logo span,
